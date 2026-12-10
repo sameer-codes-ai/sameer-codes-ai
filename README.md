@@ -1,140 +1,98 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-banner.webp" width="860" alt="" />
+</p>
 
-  <!-- Dynamic Typing Header -->
-  <a href="https://github.com/sameer-codes-ai">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+Sameer+Kumar+%F0%9F%91%8B;Full-Stack+Developer+%26+AI+Enthusiast;B.Tech+CSE+%40+VIT+Vellore;Competitive+Programmer+%26+Hackathon+Builder" alt="Typing SVG" />
-  </a>
+<h1 align="center">Hey, I’m Sameer 👋</h1>
 
-  <!-- Badges & Social Links -->
-  <p align="center">
-    <a href="https://linkedin.com/in/sameer4350" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:sameer9085kumar@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-    <a href="https://instagram.com/sameer_codes" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=sameer-codes-ai&label=Profile+Views&color=3B82F6&style=for-the-badge" alt="Profile Views" />
-  </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3400&amp;pause=950&amp;color=5A80FF&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=44&amp;lines=Debugging+Node.js+requests;Putting+LLVM+passes+on+trial;Training+video+models+on+CPU" width="540" alt="Debugging Node.js requests, experimenting with LLVM passes, and training video models on CPU" />
+</p>
 
-</div>
+<p align="center">
+  CSE @ VIT Vellore · I like figuring out where a request went<br />
+  and what happens when a model sees a different dataset.
+</p>
+
+<p align="center">
+  <a href="https://sameer-codes-ai.github.io/"><img src="https://img.shields.io/badge/Portfolio-3451EB?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sameer4350"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/sameer_codes_ai/"><img src="https://img.shields.io/badge/LeetCode-C7F464?style=for-the-badge&amp;logo=leetcode&amp;logoColor=171B24" alt="LeetCode" /></a>
+  <a href="mailto:sameer9085kumar@gmail.com"><img src="https://img.shields.io/badge/Email-222B43?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-### ⚡ About Me
+## ⚡ Just shipped
 
-```yaml
-name: Sameer Kumar
-education: B.Tech Computer Science @ VIT Vellore
-focus_areas:
-  - Full-Stack Web Development (Next.js, NestJS, FastAPI)
-  - Artificial Intelligence & Computer Vision (LLMs, YOLO, PyTorch)
-  - Web3 & Smart Contracts
-current_explorations:
-  - Large Language Models (LLMs) & Agentic Workflows
-  - AI for Sustainability & Smart Cities
-  - High-Scale System Design
-2026_targets:
-  - 📄 Publish AI Research Paper
-  - 🏆 Win National-Level Hackathons
-  - 🌍 Ship Impactful Open-Source Projects
+> [!TIP]
+> **Ever clicked a button and wondered what your backend did next?**  
+> I built the request inspector for [**BackendBhai**](https://github.com/sameer-codes-ai/BackendBhai). Wrap your usual Node.js start command and watch requests arrive in a local dashboard, complete with status and timing. [**Grab v0.1.1 ↗**](https://github.com/sameer-codes-ai/BackendBhai/releases/tag/maybeWorking)
+
+<details>
+<summary><b>Try it on a local Node.js app</b></summary>
+
+```sh
+npm install --save-dev "https://github.com/sameer-codes-ai/BackendBhai/releases/download/maybeWorking/backendbhai-instrument-0.1.1.tgz"
+npx backendbhai npm run dev
 ```
 
----
+Open the inspector URL printed in your terminal and make a request to your app.
 
-### 🛠️ Tech Arsenal
+</details>
 
-<div align="center">
+## 🎮 Take something for a spin
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts&theme=dark" alt="Languages" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react,nextjs&theme=dark" alt="Frontend" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,flask&theme=dark" alt="Backend" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase&theme=dark" alt="Databases" /> |
-| **AI / ML & Data** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI/ML" /><br><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=ultralytics&logoColor=black" /> |
-| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma&theme=dark" alt="Tools" /> |
-
-</div>
-
----
-
-### 🚀 Featured Builds
-
-<table width="100%">
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🎬 LeetFlix V3</h3>
-      <p align="center">A modern competitive programming platform inspired by streaming UI/UX, built for seamless problem-solving and curated coding tracks.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      </p>
+      <a href="https://leetflixv3.vercel.app/">
+        <img src="https://raw.githubusercontent.com/sameer-codes-ai/sameer-codes-ai.github.io/main/src/assets/leetflix.webp" alt="Red cinema play button wrapped in film strips" />
+      </a>
+      <h3>🎬 LeetFlix V3</h3>
+      <p>Think you know your favorite show? Try a timed quiz and see where you land on the leaderboard.</p>
+      <a href="https://leetflixv3.vercel.app/"><b>Play a quiz ↗</b></a> · <a href="https://github.com/sameer-codes-ai/LeetFlixV3">Code</a>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🚦 AI Traffic Vision</h3>
-      <p align="center">Real-time object detection and computer vision pipeline designed for smart traffic management and automated flow analytics.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white" />
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      </p>
+      <a href="https://github.com/sameer-codes-ai/DecentralisedDreamers">
+        <img src="https://raw.githubusercontent.com/sameer-codes-ai/sameer-codes-ai.github.io/main/src/assets/cryptic-bird.webp" alt="Purple voxel bird flying through a pixel landscape" />
+      </a>
+      <h3>🐦 Cryptic Bird</h3>
+      <p>A JavaFX arcade game with Solidity-powered token rewards, built at DevJams ’24.</p>
+      <a href="https://github.com/sameer-codes-ai/DecentralisedDreamers"><b>Explore the game ↗</b></a>
     </td>
   </tr>
 </table>
 
----
+## 🔬 From the lab
 
-### 🏆 Milestones & Achievements
+- **[LLVM Pass Selection · V2 Preview](https://github.com/sameer-codes-ai/Intelligent-Compiler-Optimization-Using-Machine-Learning)**  
+  *Can I beat `-O3`?* I’m testing custom pass pipelines on PolyBench/C and checking that their output matches before comparing runtimes.
+- **[ARGUS](https://github.com/sameer-codes-ai/ARGUS-Adaptive-Relational-Graph-Understanding-System)**  
+  *What happens when the camera footage changes?* Our graph transformer scored well on RLVD clips and struggled on zero-shot UCF-Crime footage. That gap is the part I want to understand.
+- **[PREFRAG](https://github.com/sameer-codes-ai/AI-based-Memory-Fragmentation-Prediction-and-Prevention)**  
+  *When is it worth rearranging memory?* I built a heap simulator to see when predicting fragmentation makes compaction worthwhile.
 
-- 🥇 **Rank 11** — *Urban Vision AI Hackathon (Phase 2)*
-- 💻 **500+ Problems Solved** across DSA & Competitive Programming platforms
-- 🏅 **Top 22%** — *LeetCode Weekly Contest 503*
-- 🎖️ **Gold Medal of Distinction** — *National Science Olympiad (SOF)*
+<details>
+<summary><b>🗂️ Open more projects</b></summary>
 
----
+- **ImpactTrack** — Follow an NGO donation from a budget item to a verified receipt.
+- **graVITas-Inspired Portal** — Event approvals, registration queues, QR passes, and volunteer check-in.
+- **AURA** — VideoMAE experiments on 12 classes, with video-level splits and INT8 ONNX export.
+- **Cross-Domain Intrusion Detection** — What transfers when a detector moves from one network dataset to another?
+- **HERD AI** — Crowd congestion forecasts and response comparisons in simulated venues.
+- **[UsefulScripts](https://github.com/sameer-codes-ai/UsefulScripts)** — Batch-convert Office files and merge PDFs locally.
 
-### 📊 GitHub Telemetry
+[Browse the full portfolio ↗](https://sameer-codes-ai.github.io/#work)
 
-<div align="center">
-
-  <!-- Reliable Streak Stats (Demolab Official Host) -->
-  <a href="https://github.com/sameer-codes-ai">
-    <img height="165" src="https://streak-stats.demolab.com?user=sameer-codes-ai&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
-  </a>
-  <a href="https://github.com/sameer-codes-ai">
-    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sameer-codes-ai&layout=compact&theme=tokyonight&hide_border=true&border_radius=8" alt="Top Languages" />
-  </a>
-
-  <br/><br/>
-
-  <!-- Contribution Graph -->
-  <a href="https://github.com/sameer-codes-ai">
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sameer-codes-ai&theme=tokyo-night&hide_border=true&area=true&custom_title=Sameer's%20Contribution%20Pulse" alt="Contribution Graph" />
-  </a>
-
-</div>
+</details>
 
 ---
 
-<div align="center">
+<p align="center">
+  <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>Next.js</kbd> <kbd>PostgreSQL</kbd>
+  <kbd>Python</kbd> <kbd>PyTorch</kbd> <kbd>LLVM</kbd> <kbd>Docker</kbd>
+</p>
 
-```cpp
-while (!Success) {
-    Learn();
-    Build();
-    Fail();
-    Improve();
-}
-return Success;
-```
-
-**"Code. Learn. Build. Repeat."**  
-⭐ *If you find my repositories helpful, consider dropping a star!*
-
-</div>
+<p align="center">
+  <sub>Off the workbench · 250+ DSA problems solved · <a href="https://github.com/sameer-codes-ai/LeetCode-Submissions">Browse my solutions</a></sub>
+</p>
