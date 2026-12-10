@@ -53,12 +53,13 @@ Open the inspector URL printed in your terminal and make a request to your app.
       <a href="https://leetflixv3.vercel.app/"><b>Play a quiz ↗</b></a> · <a href="https://github.com/sameer-codes-ai/LeetFlixV3">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sameer-codes-ai/DecentralisedDreamers">
-        <img src="https://raw.githubusercontent.com/sameer-codes-ai/sameer-codes-ai.github.io/main/src/assets/cryptic-bird.webp" alt="Purple voxel bird flying through a pixel landscape" />
+      <!-- The repo link and preview become public when you publish NITS. -->
+      <a href="https://github.com/sameer-codes-ai/NITS-NGO-Impact-Tracker">
+        <img src="https://opengraph.githubassets.com/impacttrack-profile-2026/sameer-codes-ai/NITS-NGO-Impact-Tracker" alt="ImpactTrack repository preview" />
       </a>
-      <h3>🐦 Cryptic Bird</h3>
-      <p>A JavaFX arcade game with Solidity-powered token rewards, built at DevJams ’24.</p>
-      <a href="https://github.com/sameer-codes-ai/DecentralisedDreamers"><b>Explore the game ↗</b></a>
+      <h3>🔎 ImpactTrack</h3>
+      <p>Ever wondered where a donation actually goes? Follow it from a line item in an NGO’s budget to the receipt that shows what it paid for.</p>
+      <a href="https://github.com/sameer-codes-ai/NITS-NGO-Impact-Tracker"><b>Explore the project ↗</b></a>
     </td>
   </tr>
 </table>
@@ -75,7 +76,6 @@ Open the inspector URL printed in your terminal and make a request to your app.
 <details>
 <summary><b>🗂️ Open more projects</b></summary>
 
-- **ImpactTrack** — Follow an NGO donation from a budget item to a verified receipt.
 - **graVITas-Inspired Portal** — Event approvals, registration queues, QR passes, and volunteer check-in.
 - **AURA** — VideoMAE experiments on 12 classes, with video-level splits and INT8 ONNX export.
 - **Cross-Domain Intrusion Detection** — What transfers when a detector moves from one network dataset to another?
@@ -94,5 +94,31 @@ Open the inspector URL printed in your terminal and make a request to your app.
 </p>
 
 <p align="center">
-  <sub>Off the workbench · 250+ DSA problems solved · <a href="https://github.com/sameer-codes-ai/LeetCode-Submissions">Browse my solutions</a></sub>
+  <sub>Off the workbench · 500+ DSA problems solved · <a href="https://github.com/sameer-codes-ai/LeetCode-Submissions">Browse my solutions</a></sub>
+</p>
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=sameer-codes-ai&amp;show_icons=true&amp;hide_rank=true&amp;title_color=92B5FF&amp;text_color=D2DAEC&amp;icon_color=C7F464&amp;border_color=243252&amp;bg_color=111827" />
+    <img width="390" src="https://github-readme-stats-fast.vercel.app/api?username=sameer-codes-ai&amp;show_icons=true&amp;hide_rank=true&amp;title_color=315BDA&amp;text_color=263246&amp;icon_color=315BDA&amp;border_color=DAE3FF&amp;bg_color=F6F8FF" alt="Sameer’s GitHub activity stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sameer-codes-ai&amp;layout=compact&amp;langs_count=6&amp;title_color=92B5FF&amp;text_color=D2DAEC&amp;border_color=243252&amp;bg_color=111827" />
+    <img width="300" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sameer-codes-ai&amp;layout=compact&amp;langs_count=6&amp;title_color=315BDA&amp;text_color=263246&amp;border_color=DAE3FF&amp;bg_color=F6F8FF" alt="Languages across Sameer’s public repositories" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>🐍 The contribution snake is eating my commit history.</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sameer-codes-ai/sameer-codes-ai/profile-assets/github-snake-dark.svg" />
+    <img width="860" src="https://raw.githubusercontent.com/sameer-codes-ai/sameer-codes-ai/profile-assets/github-snake.svg" alt="Animated snake eating squares on Sameer’s GitHub contribution calendar" />
+  </picture>
 </p>
